@@ -2,67 +2,164 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ripple Routines | More measure-ups for Perth renovators</title>
 <meta name="description" content="Facebook ads that bring Perth homeowners to your renovation business, and an assistant that replies to every enquiry within a minute and books the measure-up.">
-<link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#071520">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23071520'/><circle cx='16' cy='16' r='11' fill='none' stroke='%236fb1dd' stroke-width='2'/><circle cx='16' cy='16' r='5.5' fill='none' stroke='%236fb1dd' stroke-width='2'/><circle cx='16' cy='16' r='1.6' fill='%23e8f1f5'/></svg>">
+<link rel="stylesheet" href="scrollcraft.css">
+<link rel="stylesheet" href="site.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<header><div class="wrap">
-  <a class="brand" href="/">Ripple Routines</a>
-  <nav><a href="#what">What you get</a><a href="#how">How it works</a><a href="#contact">Contact</a></nav>
-</div></header>
 
-<main class="wrap">
-  <h1>Renovation enquiries answered in under a minute, and the measure-up booked.</h1>
-  <p class="lede">I run Facebook and Instagram ads for Perth kitchen and bathroom renovators, patio builders and roofers. Every enquiry the ads bring in gets a reply within a minute, day or night, from an assistant that asks your usual questions and books the measure-up into your calendar.</p>
-  <a class="btn" href="https://calendly.com/reeceboaden-bs_r/discovery-call">Book a call</a>
+<div class="water" aria-hidden="true">
+  <div class="water__sheen"></div>
+  <canvas></canvas>
+</div>
+<div class="sc-grain" aria-hidden="true"></div>
 
-  <h2>Why the first minute matters</h2>
-  <p>Homeowners often send the same enquiry to two or three builders and go with whoever gets back to them first. You're on site all day, so a Facebook message that arrives at 7pm can sit until the next morning, and by then they may have booked someone else.</p>
+<nav class="rail" aria-label="Sections">
+  <a href="#minute"><span>The first minute</span></a>
+  <a href="#ripple"><span>The ripple</span></a>
+  <a href="#chat"><span>What they see</span></a>
+  <a href="#after"><span>After the booking</span></a>
+  <a href="#start"><span>How it starts</span></a>
+  <a href="#call"><span>Book a call</span></a>
+</nav>
 
-  <h2 id="what">What you get</h2>
-  <ul>
-    <li>Ads aimed at homeowners in the suburbs you work in, with new creative every month.</li>
-    <li>An enquiry assistant that replies by text or Messenger within a minute, asks your questions (the job, suburb, budget, timing and a few photos) and books the measure-up into your calendar.</li>
-    <li>Reminder texts so people turn up, and follow-ups for anyone who goes quiet.</li>
-    <li>A text to you for every booking, with a two-line summary of the job.</li>
-    <li>In the first week, a message to everyone who got a quote from you in the last year and didn't go ahead.</li>
-    <li>A monthly call with the numbers: what the ads cost, how many measure-ups they booked and how many became jobs.</li>
-  </ul>
+<main>
 
-  <h2>What the homeowner sees</h2>
-  <p class="muted">An example conversation with a demo business. Your assistant uses your services, prices and measure-up times.</p>
-  <div class="chat" aria-label="Example enquiry conversation">
-    <p class="msg us">Hi, thanks for getting in touch with Riverside Kitchens &amp; Bathrooms! What are you thinking of renovating?</p>
-    <p class="msg them">We want to redo our main bathroom, it's pretty dated</p>
-    <p class="msg us">We can help with a bathroom reno. Which suburb are you in?</p>
-    <p class="msg them">Duncraig</p>
-    <p class="msg us">Nice, Duncraig's right in our area. Have you got a rough budget in mind?</p>
-    <p class="msg them">Maybe around 25k?</p>
-    <p class="msg us">Thanks. Could you text a couple of photos of the bathroom to this number? Then I can book a free measure-up with Dave: would Wednesday at 10:00am or Thursday at 1:00pm suit better?</p>
-    <p class="msg them">Wednesday works. It's Sam</p>
-    <p class="msg us">You're booked in, Sam. Dave will see you Wednesday at 10:00am, and you'll get a reminder text the day before.</p>
-  </div>
+  <section id="top" class="hero" data-sc-act="flow" data-sc-drift="#071520">
+    <div class="hero__bar">
+      <a class="mark" href="/" aria-label="Ripple Routines, home">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" /><circle cx="16" cy="16" r="7" /><circle cx="16" cy="16" r="1.8" class="dot" /></svg>
+        Ripple Routines
+      </a>
+      <a class="bar-link" href="https://calendly.com/reeceboaden-bs_r/discovery-call">Book a call</a>
+    </div>
+    <span class="drop-anchor hero__drop" data-anchor="hero"><span class="droplet"></span></span>
+    <div class="hero__copy">
+      <h1 class="sc-display sc-display--xl">Enquiries answered in under a&nbsp;minute. Measure&#8209;ups&nbsp;booked.</h1>
+      <p class="sc-lede">Facebook and Instagram ads for Perth renovators, patio builders and roofers, with an assistant that replies day or night.</p>
+      <a class="cta" href="https://calendly.com/reeceboaden-bs_r/discovery-call">Book a call</a>
+    </div>
+    <div class="hero__lip" data-sc-parallax="-1.4" aria-hidden="true"></div>
+  </section>
 
-  <h2 id="how">How it works</h2>
-  <ol class="steps">
-    <li><h3>A 15-minute phone call</h3><p>How work comes in now, what a typical job is worth and how many more you can take on. No cost, no obligation.</p></li>
-    <li><h3>Set up in a week</h3><p>The ads, plus the assistant trained on your services, price ranges and measure-up times and connected to your calendar.</p></li>
-    <li><h3>Go live and watch the bookings</h3><p>You get a text for each measure-up booked. Each month we go over the numbers and adjust the ads.</p></li>
-  </ol>
+  <section id="minute" data-sc-act="pin" data-sc-span="2.4" data-sc-drift="#040b12">
+    <div data-sc-stage class="tension">
+      <span class="drop-anchor tension__drop" data-anchor="minute"></span>
+      <span class="stamp" data-sc-cue="0 0.5 0 0.2">7:04 pm</span>
+      <h2 class="eyebrow" data-sc-cue="0 0.96 0 0.06">Why the first minute matters</h2>
+      <div class="tension__lines">
+        <p class="sc-lede" data-sc-cue="0.02 0.3">Say it's 7:04 pm, and a homeowner messages you about redoing their bathroom.</p>
+        <p class="sc-lede" data-sc-cue="0.26 0.54">They've sent the same message to two other builders.</p>
+        <p class="sc-lede" data-sc-cue="0.5 0.78">You're on site all day, so you see it at 6:40 the next morning.</p>
+        <p class="sc-lede" data-sc-cue="0.72 1">By then they may have booked whoever got back to them first.</p>
+      </div>
+    </div>
+  </section>
 
-  <h2>Founding clients</h2>
-  <p>I'm taking on three founding clients per trade in Perth. For them, the first 7 days of setup are free. You cover the ad spend for that week, and if it books you measure-ups we talk about keeping it going.</p>
-  <p class="muted">It suits owner-run renovation, patio and roofing businesses with good reviews, jobs mostly worth $10k or more, and room for more work.</p>
+  <section id="turn" class="turn" data-sc-act="flow" data-sc-drift="#0a1d2b">
+    <div class="turn__inner">
+      <h2 class="sc-display sc-display--lg" data-sc-cue="0.1 0.86" data-sc-kinetic="words">Now every message gets a reply in under a&nbsp;minute.</h2>
+      <p class="sc-body" data-sc-cue="0.16 0.86">Day or night, in your business's name, from an assistant that knows your services, price ranges and measure-up times.</p>
+    </div>
+  </section>
 
-  <h2 id="contact">Contact</h2>
-  <p>Reece Boaden, Perth, Western Australia.<br>
-  Email <a href="mailto:reece@rippleroutines.com">reece@rippleroutines.com</a> or <a href="https://calendly.com/reeceboaden-bs_r/discovery-call">book a call</a>.</p>
+  <section id="ripple" data-sc-act="pin" data-sc-span="4.6" data-sc-drift="#061723">
+    <div data-sc-stage class="chain">
+      <div class="chain__copy">
+        <h2 class="sc-display sc-display--md">One enquiry, and everything it sets&nbsp;off.</h2>
+        <ol class="chain__steps">
+          <li><h3>Your ad</h3><p>Shown to homeowners in the suburbs you work in, with new creative every month.</p></li>
+          <li><h3>They enquire</h3><p>A Facebook or Messenger enquiry, often after you've knocked off for the day.</p></li>
+          <li><h3>A reply within a minute</h3><p>By text or Messenger, day or night, in your business's name.</p></li>
+          <li><h3>Your usual questions</h3><p>The job, the suburb, a rough budget, the timing, and a few photos.</p></li>
+          <li><h3>The measure-up, booked</h3><p>It offers two times from your calendar and books the one they pick.</p></li>
+          <li><h3>Reminders and follow-ups</h3><p>A reminder text so people turn up, and a follow-up for anyone who goes quiet.</p></li>
+          <li><h3>A text to you</h3><p>Every booking, with a two-line summary of the job, so you know what you're walking into.</p></li>
+        </ol>
+      </div>
+      <div class="chain__map" aria-hidden="true">
+        <span class="chain__node is-lit" data-anchor="chain"><i></i><b>Your ad</b></span>
+        <span class="chain__node"><i></i><b>Enquiry</b></span>
+        <span class="chain__node"><i></i><b>Reply in under a minute</b></span>
+        <span class="chain__node"><i></i><b>Questions</b></span>
+        <span class="chain__node"><i></i><b>Measure-up booked</b></span>
+        <span class="chain__node"><i></i><b>Reminders</b></span>
+        <span class="chain__node"><i></i><b>Text to you</b></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="chat" class="sc-section chat-act" data-sc-act="flow" data-sc-drift="#0a1b28">
+    <div class="sc-wrap chat-act__grid">
+      <div class="sc-stack chat-act__lead" data-sc-in>
+        <h2 class="sc-display sc-display--md">What the homeowner sees</h2>
+        <p class="sc-body">An example conversation with a demo business. Your assistant uses your services, prices and measure-up times.</p>
+      </div>
+      <div class="chat" aria-label="Example enquiry conversation" data-sc-stagger="80" data-sc-in>
+        <p class="msg us">Hi, thanks for getting in touch with Riverside Kitchens &amp; Bathrooms! What are you thinking of renovating?</p>
+        <p class="msg them">We want to redo our main bathroom, it's pretty dated</p>
+        <p class="msg us">We can help with a bathroom reno. Which suburb are you in?</p>
+        <p class="msg them">Duncraig</p>
+        <p class="msg us">Nice, Duncraig's right in our area. Have you got a rough budget in mind?</p>
+        <p class="msg them">Maybe around 25k?</p>
+        <p class="msg us">Thanks. Could you text a couple of photos of the bathroom to this number? Then I can book a free measure-up with Dave: would Wednesday at 10:00am or Thursday at 1:00pm suit better?</p>
+        <p class="msg them">Wednesday works. It's Sam</p>
+        <p class="msg us">You're booked in, Sam. Dave will see you Wednesday at 10:00am, and you'll get a reminder text the day before.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="after" class="after-act" data-sc-act="flow" data-sc-drift="#0b2131">
+    <div class="after" data-sc-reveal="iris" data-sc-reveal-at="0.08 0.46">
+      <div class="after__inner">
+        <h2 class="sc-display sc-display--md">The ripples keep going after the&nbsp;booking.</h2>
+        <dl class="after__list">
+          <div><dt>In the first week</dt><dd>A message to everyone who got a quote from you in the last year and didn't go ahead.</dd></div>
+          <div><dt>Every month</dt><dd>A call with the numbers: what the ads cost, how many measure-ups they booked and how many became jobs. Then we adjust the ads.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="start" class="sc-section start" data-sc-act="flow" data-sc-drift="#091a27">
+    <div class="sc-wrap start__grid">
+      <div class="start__how" data-sc-in>
+        <h2 class="sc-display sc-display--md">How it starts</h2>
+        <ol class="steps" data-sc-stagger="70" data-sc-in>
+          <li><h3>A 15-minute phone call</h3><p>How work comes in now, what a typical job is worth and how many more you can take on. No cost, no obligation.</p></li>
+          <li><h3>Set up in a week</h3><p>The ads, plus the assistant trained on your services, price ranges and measure-up times and connected to your calendar.</p></li>
+          <li><h3>Go live and watch the bookings</h3><p>You get a text for each measure-up booked. Each month we go over the numbers and adjust the ads.</p></li>
+        </ol>
+      </div>
+      <aside class="founding" data-sc-in>
+        <h2>Founding clients</h2>
+        <p>I'm taking on three founding clients per trade in Perth. For them, the first 7 days of setup are free. You cover the ad spend for that week, and if it books you measure-ups we talk about keeping it going.</p>
+        <p class="soft">It suits owner-run renovation, patio and roofing businesses with good reviews, jobs mostly worth $10k or more, and room for more work.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="call" data-sc-act="pin" data-sc-span="1.3" data-sc-drift="#050e16">
+    <div data-sc-stage class="close">
+      <div class="close__inner">
+        <h2 class="sc-display sc-display--lg" data-sc-cue="0.02" data-sc-kinetic="lines">Talk it through in 15&nbsp;minutes.</h2>
+        <p class="sc-body" data-sc-cue="0.06">How work comes in now, what a typical job is worth and how many more you can take on. No cost, no obligation.</p>
+        <a class="cta cta--big" href="https://calendly.com/reeceboaden-bs_r/discovery-call" data-anchor="call" data-sc-magnet="0.26" data-sc-cue="0.04" data-sc-rise="0">Book a call</a>
+        <p class="contact" data-sc-cue="0.08">Or email <a href="mailto:reece@rippleroutines.com">reece@rippleroutines.com</a>. Reece Boaden, Perth, Western Australia.</p>
+      </div>
+      <footer class="foot">Ripple Routines &middot; Perth, WA &middot; <a href="/privacy">Privacy policy</a></footer>
+    </div>
+  </section>
+
 </main>
 
-<footer><div class="wrap">
-  Ripple Routines &middot; Perth, WA &middot; <a href="/privacy">Privacy policy</a>
-</div></footer>
+<script src="scrollcraft.js"></script>
+<script>ScrollCraft.mount(document.body);</script>
+<script src="site.js"></script>
 </body>
 </html>
