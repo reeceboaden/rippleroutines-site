@@ -47,5 +47,9 @@ a { color: var(--accent); }
 .steps li::before { content: counter(s); position: absolute; left: 18px; top: 16px; width: 26px; height: 26px; border-radius: 50%; background: var(--accent); color: var(--accent-text); font-weight: 700; font-size: 14px; display: grid; place-items: center; }
 .steps p { margin: 0; color: var(--muted); }
 .muted { color: var(--muted); }
+.chat { border: 1px solid var(--line); background: var(--card); border-radius: 12px; padding: 18px; display: flex; flex-direction: column; gap: 8px; max-width: 520px; }
+.msg { margin: 0; padding: 9px 13px; border-radius: 14px; max-width: 85%; font-size: 15px; line-height: 1.45; }
+.msg.us { align-self: flex-start; background: var(--line); border-bottom-left-radius: 4px; }
+.msg.them { align-self: flex-end; background: var(--accent); color: var(--accent-text); border-bottom-right-radius: 4px; }
 footer { border-top: 1px solid var(--line); margin-top: 72px; padding: 24px 0 40px; font-size: 14px; color: var(--muted); }
 footer a { color: var(--muted); }
