@@ -28,7 +28,8 @@ body {
 .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
 header { border-bottom: 1px solid var(--line); }
 header .wrap { display: flex; justify-content: space-between; align-items: center; padding-top: 18px; padding-bottom: 18px; }
-.brand { font-weight: 700; color: var(--text); text-decoration: none; letter-spacing: .01em; }
+@font-face { font-family: "Instrument Serif"; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/instrument-serif-italic.woff2) format("woff2"); }
+.brand { font-family: "Instrument Serif", "Iowan Old Style", "Palatino Linotype", Georgia, serif; font-style: italic; font-weight: 400; font-size: 1.5rem; color: var(--text); text-decoration: none; letter-spacing: .01em; white-space: nowrap; }
 nav a { color: var(--muted); text-decoration: none; margin-left: 18px; font-size: 15px; }
 nav a:hover { color: var(--text); }
 h1 { font-size: clamp(30px, 5vw, 42px); line-height: 1.15; margin: 56px 0 16px; }

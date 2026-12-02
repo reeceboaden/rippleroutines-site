@@ -72,9 +72,20 @@ main { position: relative; z-index: 2; }
   display: flex; justify-content: space-between; align-items: center;
   padding: var(--sc-5) var(--sc-gutter); padding-right: calc(var(--sc-gutter) + 32px);
 }
-.mark { display: inline-flex; align-items: center; gap: 10px; font-weight: 650; text-decoration: none; letter-spacing: 0.005em; }
-.mark svg { width: 26px; height: 26px; fill: none; stroke: var(--sc-accent); stroke-width: 2; }
+@font-face {
+  font-family: "Instrument Serif"; font-style: italic; font-weight: 400; font-display: swap;
+  src: url(fonts/instrument-serif-italic.woff2) format("woff2");
+}
+.mark { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; }
+.mark svg { width: 30px; height: 30px; fill: none; stroke: var(--sc-accent); stroke-width: 2; overflow: visible; }
 .mark .dot { fill: var(--sc-ink); stroke: none; }
+.mark .wave { stroke-width: 1.2; transform-box: fill-box; transform-origin: center; opacity: 0; animation: mark-wave 4.2s 0.84s cubic-bezier(0.25, 0.5, 0.4, 1) infinite; }
+@keyframes mark-wave { 0% { transform: scale(1); opacity: 0.8; } 60%, 100% { transform: scale(1.75); opacity: 0; } }
+.mark__word {
+  font-family: "Instrument Serif", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  font-style: italic; font-weight: 400; font-size: 1.6rem; line-height: 1; letter-spacing: 0.01em; color: var(--sc-ink); white-space: nowrap;
+}
+@media (prefers-reduced-motion: reduce) { .mark .wave { animation: none; } }
 .bar-link { color: var(--sc-ink-soft); font-size: var(--sc-t-sm); }
 .bar-link:hover { color: var(--sc-ink); }
 .hero__copy {
